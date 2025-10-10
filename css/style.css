@@ -5,6 +5,12 @@
   text-decoration: none;
   box-sizing: border-box;
 }
+html {
+  scroll-behavior: smooth;
+}
+a {
+  color: #fff;
+}
 
 :root {
   --main-color: #bb2d3b;
@@ -18,7 +24,7 @@
   margin-right: auto;
 }
 
-@media (min-width: 1080px) {
+@media (min-width: 1100px) {
   .container {
     width: 1100px;
   }
@@ -146,40 +152,6 @@ header .more-details span:hover {
   background-color: var(--main-color);
   border-color: transparent;
 }
-
-/* start media q */
-@media (max-width: 992px) {
-  header .content {
-    flex-direction: column;
-  }
-
-  header .content nav ul li {
-    margin-right: 0;
-  }
-
-  header .content nav button {
-    margin-left: 0;
-  }
-
-  header .text p {
-    width: 85%;
-  }
-}
-
-@media (max-width: 545px) {
-  header .content nav {
-    flex-direction: column;
-  }
-
-  header .text h1 {
-  }
-
-  header .content nav ul li a {
-    font-size: 10px;
-  }
-}
-
-/* end media q */
 /* end header and landing page */
 /* start our skills section */
 .our-skills {
@@ -264,10 +236,6 @@ header .more-details span:hover {
   justify-content: space-between;
   align-items: center;
 }
-
-.great-results .image {
-}
-
 .great-results .image img {
   max-width: 100%;
 }
@@ -309,8 +277,9 @@ header .more-details span:hover {
 .best-part {
   background-color: var(--main-color);
   margin-top: 20px;
+  padding: 20px 0;
   width: 100%;
-  height: 300px;
+  min-height: 300px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -405,6 +374,7 @@ header .more-details span:hover {
 .who-us .for-more {
   display: flex;
   justify-content: space-around;
+  flex-wrap: wrap;
 }
 
 .who-us .for-more div {
@@ -462,8 +432,8 @@ header .more-details span:hover {
   font-weight: bold;
   color: var(--main-color);
 }
-.felling button {
-  padding: 10px 20px;
+.felling a {
+  padding: 0px 15px;
   border-radius: 6px;
   background-color: #bb2d3b5d;
   border: none;
@@ -473,9 +443,11 @@ header .more-details span:hover {
   font-size: 20px;
   transition: 0.5s;
 }
-.felling button:hover {
+.felling a:hover {
   background-color: var(--main-color);
   cursor: pointer;
+  transform: translateY(-1px);
+  box-shadow: 0px 4px  10px  rgba(0, 0, 0, 0.329);
 }
 
 /* end feeling convinced section */
@@ -527,3 +499,81 @@ footer ul li {
   padding-left: 10px;
 }
 /* end footer */
+/* start media  */
+/* start media q for header and landing page */
+@media (max-width: 992px) {
+  header .content {
+    flex-direction: column;
+  }
+
+  header .content nav ul li {
+    margin-right: 0;
+  }
+
+  header .content nav button {
+    margin-left: 0;
+  }
+
+  header .text p {
+    width: 85%;
+  }
+  .about-ours .image img,
+  .great-results .image img {
+    display: none;
+  }
+  .about-ours .text,
+  .great-results .text {
+    text-align: center;
+  }
+  .about-ours .text ul li,
+  .great-results .text ul li {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 545px) {
+  header .content nav {
+    flex-direction: column;
+  }
+
+  header .text h1 {
+    font-size: 45px;
+  }
+
+  header .text p {
+    font-size: 20px;
+  }
+
+  header .content nav ul li a {
+    font-size: 10px;
+  }
+}
+@media (max-width: 320px) {
+  header .logo img {
+    width: 155px;
+  }
+  header .content nav ul li {
+    padding: 5px;
+  }
+  header .text h1 {
+    font-size: 35px;
+  }
+  header .text p {
+    font-size: 10px;
+  }
+  header .more-details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
+/* end media for header and landing page */
+/* end media  */
+/* end style css */
+/* start from css */
+
+/* end from css */
+
+
